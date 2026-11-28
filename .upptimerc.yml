@@ -5,8 +5,6 @@ repo: upptime-checks
 sites:
   - name: Newton
     url: https://buehler.rocks/
-  - name: Uberspace
-    url: https://stunkymonkey.de/
   - name: Amani-Kinderdorf
     url: https://www.amani-kinderdorf.de/
 
